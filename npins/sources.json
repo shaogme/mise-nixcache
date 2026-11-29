@@ -11,17 +11,17 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v2026.11.7",
-      "revision": "8794f6cfd58eb570da48dda5b925425472457564",
-      "url": "https://api.github.com/repos/jdx/mise/tarball/refs/tags/v2026.11.7",
-      "hash": "sha256-gXFJpvOFpezRi85pwmHNkWpX1v+vV7VY4o0q7hUYMb8="
+      "version": "v2026.11.15",
+      "revision": "c5d00e1f922a9afdd250419f35abf1b50965d84e",
+      "url": "https://api.github.com/repos/jdx/mise/tarball/refs/tags/v2026.11.15",
+      "hash": "sha256-/dmTSVZorUNiL9+gKR2kz/PWS3rhvExUvIKTUqhzvA0="
     },
     "nixpkgs": {
       "type": "Channel",
       "name": "nixpkgs-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1109744.4fe25e12eb9f/nixexprs.tar.xz",
-      "hash": "sha256-4/Yzr1fWTh/zBAR1tR84ZQ1Zhmor8AXwgD4AS7sPn60="
+      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1132187.9de57ddbd4f8/nixexprs.tar.xz",
+      "hash": "sha256-1uN1gTtgKX8yFU7r9oRTc9s+zfah6gVDmqkAItURGeg="
     }
   },
   "version": 8
