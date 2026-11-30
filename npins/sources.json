@@ -11,10 +11,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v2026.11.15",
-      "revision": "c5d00e1f922a9afdd250419f35abf1b50965d84e",
-      "url": "https://api.github.com/repos/jdx/mise/tarball/refs/tags/v2026.11.15",
-      "hash": "sha256-/dmTSVZorUNiL9+gKR2kz/PWS3rhvExUvIKTUqhzvA0="
+      "version": "v2026.11.16",
+      "revision": "07fa95a8ef3e46c3f024a2144ff0799e4452dcc4",
+      "url": "https://api.github.com/repos/jdx/mise/tarball/refs/tags/v2026.11.16",
+      "hash": "sha256-NGCLzFMCCQ/i8jrq5lVJAHX+o3bNynR9jA2E834P4g4="
     },
     "nixpkgs": {
       "type": "Channel",
